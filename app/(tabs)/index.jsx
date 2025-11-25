@@ -45,7 +45,7 @@ const HomeScreen = () => {
       }));
 
       setCategories(transformedCategories);
-
+console.log("transformedCategories")
     //   if (!selectedCategory) {
     //     await loadCategoryData(transformedCategories[0].name);
     //     setSelectedCategory(transformedCategories[0].name);
